@@ -86,3 +86,24 @@ As I user I want to be able to logout from my account so that I can be sure my a
 
 **## Priority:** 
 Must-have
+
+**# User Story-7:**
+-------------------
+As a system I want to send invitation mails to the users for the upcoming events so that the user can follow up the events.
+
+**## Acceptance Criterias**
+- [ ]  A user should be able to see the events short descriptions in his/her email 
+
+**## Priority:** 
+Nice to have
+
+**# User Story-8:**
+-------------------
+As a user, I want to evaluate this application. So that , App creators fix bugs, handle issues, and improve the app.
+
+**## Acceptance Criterias**
+- [ ]  A user should be able to give rating as 1 star (poor), 2 stars (below expectations), 3 stars (average), 4 stars (above expectations) and 5 stars (awesome) 
+- [ ] A user should be able to write comment in the text box and send it to the owner of the product. 
+**## Priority:** 
+Nice to have
+
