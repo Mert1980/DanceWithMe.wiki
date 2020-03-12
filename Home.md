@@ -72,5 +72,6 @@ find me.
 - [ ] A user should be able to write his/her desired partner’s height range 
   (120-140, 140-160, 160-180, 180-200) in a radio button
 - [ ] A user should be able to write his/her desired partner’s dance interest in a radio button
+
 **## Priority:** 
 Must-have
