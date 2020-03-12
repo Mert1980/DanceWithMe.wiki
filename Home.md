@@ -75,3 +75,14 @@ find me.
 
 **## Priority:** 
 Must-have
+
+**# User Story-6:**
+-------------------
+As I user I want to be able to logout from my account so that I can be sure my account is safe.
+
+**## Acceptance Criterias**
+- [ ]  A system should be able to logout the user from all devices at once when he/she logouts from any device 
+- [ ]  A system should be able to inform the user when he/she successfully logouts. 
+
+**## Priority:** 
+Must-have
