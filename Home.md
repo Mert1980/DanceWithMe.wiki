@@ -54,24 +54,24 @@ As a user I want to create my profile along with my desired partner profile so t
 find me.
 
 **## Acceptance Criterias**
-- [ ] A user should be able to write his/her name in a text box
-- [ ] A user should be able to write his/her surname in a text box
-- [ ] A user should be able to write his/her email in a text box
-- [ ] A user should be able to write his/her password in a text box
-- [ ] A user should be able to write his/her gender in a select box
-- [ ] A user should be able to write his/her age range in a select box
-- [ ] A user should be able to write his/her weight range in a select box
-- [ ] A user should be able to write his/her height range (120-140, 140-160, 160-180, 180-200) in a check box
-- [ ] A user should be able to write his/her location (city) in a select box
-- [ ] A user should be able to write his/her dance interest in a check box
-- [ ] A user should be able to write his/her desired partner’s gender in a select box
-- [ ] A user should be able to write his/her desired partner’s age range in a select box
+- [ ] A user should be able to write his/her name in a _**text box**_
+- [ ] A user should be able to write his/her surname in a _**text box**_
+- [ ] A user should be able to write his/her email in a _**text box**_
+- [ ] A user should be able to write his/her password in a _**text box**_
+- [ ] A user should be able to select his/her gender in a _**radio button**_
+- [ ] A user should be able to select his/her age range in a _**select box**_
+- [ ] A user should be able to select his/her weight range in a _**select box**_
+- [ ] A user should be able to select his/her height range (120-140, 140-160, 160-180, 180-200) in a _**select box**_
+- [ ] A user should be able to select his/her location (city) in a _**select box**_
+- [ ] A user should be able to select his/her dance interest in a _**check box**_
+- [ ] A user should be able to select his/her **desired partner**’s gender in a _**radio button**_
+- [ ] A user should be able to select his/her **desired partner**’s age range in a _**select box**_
   (18-25, 25-35, 35-45, 45-55, 55-65)
-- [ ] A user should be able to write his/her desired partner’s weight range 
-  (60-65, 65-70, 70-75, 75-80, 80-85, 85-90) in a select box
-- [ ] A user should be able to write his/her desired partner’s height range 
-  (120-140, 140-160, 160-180, 180-200) in a radio button
-- [ ] A user should be able to write his/her desired partner’s dance interest in a radio button
+- [ ] A user should be able to select his/her **desired partner**’s weight range 
+  (60-65, 65-70, 70-75, 75-80, 80-85, 85-90) in a _**select box**_
+- [ ] A user should be able to select his/her **desired partner**’s height range 
+  (120-140, 140-160, 160-180, 180-200) in a _**select box**_
+- [ ] A user should be able to write his/her **desired partner**’s dance interest in a _**check box**_
 
 **## Priority:** 
 Must-have
@@ -104,6 +104,17 @@ As a user, I want to evaluate this application. So that , App creators fix bugs,
 **## Acceptance Criterias**
 - [ ]  A user should be able to give rating as 1 star (poor), 2 stars (below expectations), 3 stars (average), 4 stars (above expectations) and 5 stars (awesome) 
 - [ ] A user should be able to write comment in the text box and send it to the owner of the product. 
+**## Priority:** 
+Nice to have
+
+**# User Story-9:**
+-------------------
+As a user; I want to add my other social media accounts as a link. So that,  I can share my comment and photos about the application, dance events or feeling.
+
+**## Acceptance Criterias**
+- [ ]
+- [ ]
+
 **## Priority:** 
 Nice to have
 
