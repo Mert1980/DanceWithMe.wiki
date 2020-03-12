@@ -67,10 +67,10 @@ find me.
 - [ ] A user should be able to write his/her desired partner’s gender in a select box
 - [ ] A user should be able to write his/her desired partner’s age range in a select box
   (18-25, 25-35, 35-45, 45-55, 55-65)
-* A user should be able to write his/her desired partner’s weight range 
+- [ ] A user should be able to write his/her desired partner’s weight range 
   (60-65, 65-70, 70-75, 75-80, 80-85, 85-90) in a select box
-* A user should be able to write his/her desired partner’s height range 
+- [ ] A user should be able to write his/her desired partner’s height range 
   (120-140, 140-160, 160-180, 180-200) in a radio button
-* A user should be able to write his/her desired partner’s dance interest in a radio button
+- [ ] A user should be able to write his/her desired partner’s dance interest in a radio button
 **## Priority:** 
 Must-have
