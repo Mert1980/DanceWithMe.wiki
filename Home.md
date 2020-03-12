@@ -27,4 +27,50 @@ want to join.
 **## Priority:** 
 Must-have
 
+**# User Story-3:**
+-------------------
+As a user I want to login to my personal page so that I can follow my individual events.
 
+**## Acceptance Criterias**
+- [ ] A user should be able to login with his/her mail address
+
+**## Priority:** 
+Must-have
+
+**# User Story-4:**
+-------------------
+As a system I want to to able to fetch events from external service so that it can present the
+events to the user.
+
+**## Acceptance Criterias**
+- [ ]  A system should be able to retrieve events from an API service and store it in the database
+
+**## Priority:** 
+Must-have
+
+**# User Story-5:**
+-------------------
+As a user I want to create my profile along with my desired partner profile so that any user can
+find me.
+
+**## Acceptance Criterias**
+- [ ] A user should be able to write his/her name in a text box
+- [ ] A user should be able to write his/her surname in a text box
+- [ ] A user should be able to write his/her email in a text box
+- [ ] A user should be able to write his/her password in a text box
+- [ ] A user should be able to write his/her gender in a select box
+- [ ] A user should be able to write his/her age range in a select box
+- [ ] A user should be able to write his/her weight range in a select box
+- [ ] A user should be able to write his/her height range (120-140, 140-160, 160-180, 180-200) in a check box
+- [ ] A user should be able to write his/her location (city) in a select box
+- [ ] A user should be able to write his/her dance interest in a check box
+- [ ] A user should be able to write his/her desired partner’s gender in a select box
+- [ ] A user should be able to write his/her desired partner’s age range in a select box
+  (18-25, 25-35, 35-45, 45-55, 55-65)
+* A user should be able to write his/her desired partner’s weight range 
+  (60-65, 65-70, 70-75, 75-80, 80-85, 85-90) in a select box
+* A user should be able to write his/her desired partner’s height range 
+  (120-140, 140-160, 160-180, 180-200) in a radio button
+* A user should be able to write his/her desired partner’s dance interest in a radio button
+**## Priority:** 
+Must-have
