@@ -1,4 +1,4 @@
-Welcome to the DanceWithMe wiki!
+Welcome to the **DanceWithMe** wiki!
 
 **# User Story-1:**
 -------------------
