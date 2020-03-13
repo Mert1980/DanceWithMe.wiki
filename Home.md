@@ -112,7 +112,7 @@ Nice to have
 As a user; I want to add my other social media accounts as a link. So that,  I can share my comment and photos about the application, dance events or feeling.
 
 **## Acceptance Criterias**
-- [ ]
+- [ ] 
 - [ ]
 
 **## Priority:** 
