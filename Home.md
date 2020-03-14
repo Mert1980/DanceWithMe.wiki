@@ -64,7 +64,7 @@ find me.
 - [ ] A user should be able to select his/her height range (120-140, 140-160, 160-180, 180-200) in a _**select box**_
 - [ ] A user should be able to select his/her location (city) in a _**select box**_
 - [ ] A user should be able to select his/her dance interest in a _**check box**_
-- [ ] A user should be able to select his/her **desired partner**’s gender in a _**radio button**_
+- [ ] A user should be able to select his/her **desired partner**’s gender in a _**check box**_
 - [ ] A user should be able to select his/her **desired partner**’s age range in a _**select box**_
   (18-25, 25-35, 35-45, 45-55, 55-65)
 - [ ] A user should be able to select his/her **desired partner**’s weight range 
