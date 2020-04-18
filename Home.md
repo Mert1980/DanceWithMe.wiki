@@ -1,3 +1,3 @@
-Welcome to the **DanceWithMe** wiki!
+![](./client/public/images/landing.png)
 
 
