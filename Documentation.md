@@ -35,10 +35,10 @@ It contains account.js file which connects the app to Sendgrid API in order to s
 It contains authentications.js file. The auth function in this file is a middleware function that is called before the user logs out or when a user is directed to profile page.
 ### models
 It contains user.js file which defines the user schema and user data types, but also has the following functions;
-- userSchema.methods.toJSON
-		- userSchema.methods.generateAuthToken
-		- userSchema.statics.findByCredentials
-		- userSchema.statics.findMatchedUsers
-		- userSchema.pre
+ * userSchema.methods.toJSON
+ * userSchema.methods.generateAuthToken
+ * userSchema.statics.findByCredentials
+ * userSchema.statics.findMatchedUsers
+ * userSchema.pre
 ### routers
 It contains user.js file which defines the following API endpoints;
