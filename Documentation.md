@@ -6,7 +6,7 @@
     	* :file_folder: **\_\_test\_\_**
         * :file_folder: [**preparation**](#Preparation)
     	* :file_folder: **public/js**
-        * :file_folder: **src**
+        * :file_folder: [**src**](#src)
         * .gitignore
         * dev.js
         * server.js
@@ -25,10 +25,20 @@
 ## Preparation
 HTML/CSS Mockups, a list of API endpoints, and the database schema are stored in this folder.
 
-## Src
+## src
 This folder has the following folders inside;
-## db
-## emails
-## middleware
-## models
-## routers
+### db
+It contains mongoose.js file which uses mongoose to connect MongoDB Cluster.
+### emails
+It contains account.js file which connects the app to Sendgrid API in order to send a welcoming email when a user registers.
+### middleware
+It contains authentications.js file. The auth function in this file is a middleware function that is called before the user logs out or when a user is directed to profile page.
+### models
+It contains user.js file which defines the user schema and user data types, but also has the following functions;
+- userSchema.methods.toJSON
+		- userSchema.methods.generateAuthToken
+		- userSchema.statics.findByCredentials
+		- userSchema.statics.findMatchedUsers
+		- userSchema.pre
+### routers
+It contains user.js file which defines the following API endpoints;
