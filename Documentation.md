@@ -4,7 +4,7 @@
     * :file_folder: **.circleci**
     * :file_folder: **api**
     	* :file_folder: **\_\_test\_\_**
-        * :file_folder: **preparation**
+        * :file_folder: [**preparation**](#Preparation)
     	* :file_folder: **public/js**
         * :file_folder: **src**
         * .gitignore
@@ -22,3 +22,6 @@
     * package.json
 	    
 ---
+## Preparation
+HTML/CSS Mockups, a list of API endpoints, and the database schema are stored in this folder.
+
