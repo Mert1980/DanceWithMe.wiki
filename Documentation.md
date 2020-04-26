@@ -11,7 +11,7 @@
             * :file_folder: emails
             * :file_folder: middleware
             * :file_folder: models
-            * :file_folder: routers
+            * :file_folder: [routers](#routers)
         * .gitignore
         * dev.js
         * server.js
