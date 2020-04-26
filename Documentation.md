@@ -17,7 +17,7 @@
         * server.js
     * :file_folder: **client**
          * :file_folder: **public**
-         * :file_folder: [**src**](#src)
+         * :file_folder: [**src**](#src-client)
          * .gitignore
          * package.json
     * .gitignore
@@ -30,7 +30,7 @@
 ## Preparation
 HTML/CSS Mockups, a list of API endpoints, and the database schema are stored in this folder.
 
-## src
+## src(client)
 This folder has the following folders inside;
 ### db
 It contains mongoose.js file which uses mongoose to connect MongoDB Cluster.
