@@ -17,7 +17,7 @@
         * server.js
     * :file_folder: **client**
          * :file_folder: **public**
-         * :file_folder: **src**
+         * :file_folder: [**src**](#src)
          * .gitignore
          * package.json
     * .gitignore
