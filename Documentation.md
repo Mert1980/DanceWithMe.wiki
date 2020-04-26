@@ -68,3 +68,20 @@ It contains user.js file which defines the following API endpoints;
 - This function is going to run if the user is actually authenticated
 - auth middleware will find the user
 - send the user info to the front-end
+
+# client
+## public
+It contains images that are used in the app.
+## src
+It contains 2 main folders: components and routers:
+### components
+It contains 5 different components which are landing.js, login.js, logout.js, profile.js and signup.js. Some of them have multiple children.
+### routers
+The app contains 5 front-end routers which are;
+path “/” → Landing component
+- path “/users” → Signup component
+- path “/login” → Login component
+- path “/users/me” → Profile component
+- path “/users/me/viewmore” → ViewMore component
+### index.js
+This is the main entry point for the app. Server infrastructure is defined in this file. It serves our front-end and provides access to our API.
