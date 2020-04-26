@@ -51,3 +51,19 @@ It contains user.js file which defines the following API endpoints;
 - send a welcome e-mail
 - generate auth token
 - send user and token to front-end
+
+#### POST /users/login : login the user
+- find the user by its email and password
+- generate auth token
+ - send user and token to front-end
+    
+#### POST /api/users/logout : log out the user
+- if user logs out, the auth token will be removed from tokens array
+-  filter the tokens array and remove the auth token
+-  save the user
+-  send response to front-end
+ 
+#### GET /api/users/me : get user info from database
+- This function is going to run if the user is actually authenticated
+- auth middleware will find the user
+- send the user info to the front-end
