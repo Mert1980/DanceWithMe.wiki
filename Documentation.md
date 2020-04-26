@@ -9,12 +9,12 @@
         * :file_folder: **src**
         * .gitignore
         * dev.js
-   		* server.js
-	* :file_folder: **client**
-		* :file_folder: **public**
-		* :file_folder: **src**
-		* .gitignore
-		* package.json
+        * server.js
+    * :file_folder: **client**
+         * :file_folder: **public**
+         * :file_folder: **src**
+         * .gitignore
+         * package.json
     * .gitignore
     * README.md
     * index.js
@@ -25,3 +25,10 @@
 ## Preparation
 HTML/CSS Mockups, a list of API endpoints, and the database schema are stored in this folder.
 
+## Src
+This folder has the following folders inside;
+## db
+## emails
+## middleware
+## models
+## routers
