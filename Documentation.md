@@ -7,6 +7,11 @@
         * :file_folder: [**preparation**](#Preparation)
     	* :file_folder: **public/js**
         * :file_folder: [**src**](#src)
+            * :file_folder: db
+            * :file_folder: emails
+            * :file_folder: middleware
+            * :file_folder: models
+            * :file_folder: routers
         * .gitignore
         * dev.js
         * server.js
@@ -19,8 +24,7 @@
     * README.md
     * index.js
     * jest.config.js
-    * package.json
-	    
+    * package.json    
 ---
 ## Preparation
 HTML/CSS Mockups, a list of API endpoints, and the database schema are stored in this folder.
@@ -42,3 +46,8 @@ It contains user.js file which defines the user schema and user data types, but 
  * userSchema.pre
 ### routers
 It contains user.js file which defines the following API endpoints;
+#### POST /api/users : create a new user:
+- save user profile to the database
+- send a welcome e-mail
+- generate auth token
+- send user and token to front-end
